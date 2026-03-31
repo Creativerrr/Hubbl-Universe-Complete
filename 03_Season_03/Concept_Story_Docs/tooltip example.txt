@@ -1,0 +1,13 @@
+Dayparting Insight for <Brand> : 
+
+Every <WEEKDAY(Event Start Date)> during the <HOUR(Event Start Tstp)>:00 to <HOUR(Event Start Tstp)>:59 hour, <AGG(Active Accounts)> active viewers collectively watch a total of <SUM(Total Streaming Hours)> hours of <Brand> content. This data spans from <Parameters.Start Date for Explorer> to <Parameters.End Date for Explorer>.
+
+Each viewer averages <AGG(Hours per Customer)> hours revealing the depth of their engagement."
+
+
+
+Dayparting Insight for <Brand> : 
+
+Every Thursday during the 10:00 to 10:59 hour, 308 active viewers collectively watch a total of 426 hours of Binge content. This data spans from 4/03/2024 to 30/04/2024
+
+Each viewer averages 1.4 hours revealing the depth of their engagement."

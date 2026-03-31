@@ -1,0 +1,5 @@
+Add TOP 100 chart and made Dynamic zone visibility work - done
+
+Upgraded The Sight version device type icon, -done
+
+Swapped Martain id Filter - to Parameter Action - done

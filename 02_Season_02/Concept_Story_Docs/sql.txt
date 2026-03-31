@@ -1,0 +1,130 @@
+select p.account-summary-experian_head_of_household_age, p.account-summary-experian_state, p.account-summary-experian_household_income, p.account-summary-experian_household_composition, p.account-summary-experian_segment_occupation_admin_worker_likely_flag, p.account-summary-experian_segment_occupation_community_worker_likely_flag, p.account-summary-experian_segment_occupation_labourer_likely_flag, p.account-summary-experian_segment_occupation_machinery_operator_likely_flag, p.account-summary-experian_segment_occupation_managers_likely_flag, p.account-summary-experian_segment_occupation_professionals_likely_flag, p.account-summary-experian_segment_occupation_tech_and_trade_likely_flag, p.martian_id,
+p.account-summary-experian_gender, p.account-summary-experian_segment_financial_services_home_loans_first_home_buyers_likely_flag, p.account-summary-experian_property_type, de.event_date, de.device_id ,de.device_type, de.device_type as hubbl_Device_type, de.source_system  
+from prst.prst_audience_event_pivot p
+left join "data".fct_device_event  de
+on p.martian_id = de.martian_id
+
+
+
+SELECT device_id, martian_id, device_type, viewing_type, launch_type, stream_start_date, stream_end_date, viewing_type, stream_asset_class, brand, total_play_duration 
+
+FROM test.prst_hubbl_asset_stream
+
+
+
+Error Code:AF934BE3
+
+
+
+p.account-summary-experian_head_of_household_age, p.account-summary-experian_state, p.account-summary-experian_household_income, p.account-summary-experian_household_composition, p.account-summary-experian_segment_occupation_admin_worker_likely_flag, p.account-summary-experian_segment_occupation_community_worker_likely_flag, p.account-summary-experian_segment_occupation_labourer_likely_flag, p.account-summary-experian_segment_occupation_machinery_operator_likely_flag, p.account-summary-experian_segment_occupation_managers_likely_flag, p.account-summary-experian_segment_occupation_professionals_likely_flag, p.account-summary-experian_segment_occupation_tech_and_trade_likely_flag, p.martian_id,
+p.account-summary-experian_gender, p.account-summary-experian_segment_financial_services_home_loans_first_home_buyers_likely_flag, p.account-summary-experian_property_type 
+
+
+Age
+account-summary-experian_head_of_household_age]
+state
+[account-summary-experian_state]
+Income
+[account-summary-experian_household_income]
+family
+[account-summary-experian_household_composition]
+
+Occupation Group
+[account-summary-experian_segment_occupation_admin_worker_likely_flag]
+[account-summary-experian_segment_occupation_community_worker_likely_flag]
+[account-summary-experian_segment_occupation_labourer_likely_flag]
+[account-summary-experian_segment_occupation_machinery_operator_likely_flag]
+[account-summary-experian_segment_occupation_managers_likely_flag]
+[account-summary-experian_segment_occupation_professionals_likely_flag]
+[account-summary-experian_segment_occupation_tech_and_trade_likely_flag]
+
+Customers 
+[martian_id]
+
+Gender
+[account-summary-experian_gender] 
+Home Loans
+account-summary-experian_segment_financial_services_home_loans_first_home_buyers_likely_flag]
+Path
+[account-summary-experian_property_type]
+
+
+
+SELECT  
+    p."account-summary-experian_head_of_household_age", 
+    p."account-summary-experian_state", 
+    p."account-summary-experian_household_income", 
+    p."account-summary-experian_household_composition", 
+    p."account-summary-experian_mosaic_group", 
+    p."account-summary-experian_mosaic_group_name",
+    p."account-summary-experian_mosaic_type"
+    p."account-summary-experian_mosaic_type_name"
+    p."account-summary-experian_segment_occupation_admin_worker_likely_flag", 
+    p."account-summary-experian_segment_occupation_community_worker_likely_flag", 
+    p."account-summary-experian_segment_occupation_labourer_likely_flag", 
+    p."account-summary-experian_segment_occupation_machinery_operator_likely_flag", 
+    p."account-summary-experian_segment_occupation_managers_likely_flag", 
+    p."account-summary-experian_segment_occupation_professionals_likely_flag", 
+    p."account-summary-experian_segment_occupation_tech_and_trade_likely_flag", 
+    p."martian_id",
+    p."account-summary-experian_gender", 
+    p."account-summary-experian_segment_financial_services_home_loans_first_home_buyers_likely_flag", 
+    p."account-summary-experian_property_type", 
+    de."event_date", 
+    de."device_id",
+    de."device_type", 
+    de."device_type" AS "hubbl_Device_type", 
+    de."source_system",
+    has."viewing_type",
+    has."launch_type",
+    has."stream_start_date",
+    has."stream_end_date",
+    has."stream_asset_class",
+    has."brand",
+    has."total_play_duration"
+FROM prst."prst_audience_event_pivot" p
+LEFT JOIN "data"."fct_device_event" de ON p."martian_id" = de."martian_id"
+LEFT JOIN "test"."prst_hubbl_asset_stream" has ON de."device_id" = has."device_id"
+LIMIT 10;
+
+
+
+SELECT  
+    p."martian_id",
+    p."account-summary-experian_gender", 
+    p."account-summary-experian_property_type", 
+    p."account-summary-experian_head_of_household_age", 
+    p."account-summary-experian_state", 
+    p."account-summary-experian_household_income", 
+    p."account-summary-experian_household_composition", 
+    p."account-summary-experian_mosaic_group", 
+    p."account-summary-experian_mosaic_group_name",
+    p."account-summary-experian_mosaic_type",
+    p."account-summary-experian_mosaic_type_name",
+    p."account-summary-experian_segment_occupation_admin_worker_likely_flag", 
+    p."account-summary-experian_segment_occupation_community_worker_likely_flag", 
+    p."account-summary-experian_segment_occupation_labourer_likely_flag", 
+    p."account-summary-experian_segment_occupation_machinery_operator_likely_flag", 
+    p."account-summary-experian_segment_occupation_managers_likely_flag", 
+    p."account-summary-experian_segment_occupation_professionals_likely_flag", 
+    p."account-summary-experian_segment_occupation_tech_and_trade_likely_flag", 
+    p."account-summary-experian_segment_financial_services_home_loans_first_home_buyers_likely_flag", 
+    de."event_date", 
+    de."device_id",
+    de."device_type", 
+    de."device_type" AS "hubbl_Device_type", 
+    de."source_system",
+    has."viewing_type",
+    has."launch_type",
+    has."stream_start_date",
+    has."stream_end_date",
+    has."stream_asset_class",
+    has."brand",
+    has."total_play_duration"
+FROM prst."prst_audience_event_pivot" p
+LEFT JOIN "data"."fct_device_event" de ON p."martian_id" = de."martian_id"
+LEFT JOIN "test"."prst_hubbl_asset_stream" has ON de."device_id" = has."device_id"
+LIMIT 10;
+
+
+

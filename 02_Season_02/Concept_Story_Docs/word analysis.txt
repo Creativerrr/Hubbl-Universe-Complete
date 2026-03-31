@@ -1,0 +1,41 @@
+
+
+Chosen Word Label
+// If the chosen word, then label it.
+IF LOWER([Word])=LOWER([Select Word]) THEN
+    [Select Word]
+ELSE
+    ""
+END
+
+
+Chosen Word? (Reader Color)
+// Copy so we can color the reader differently.
+[Chosen Word?]
+
+
+//Choosen Word?
+// Is this the word specified in the parameter?
+IF LOWER([Word])=LOWER([Select Word]) THEN
+    TRUE
+ELSE
+    FALSE
+END
+
+Line Size
+// Size the line by occurrences for the chosen word.
+IF [Chosen Word?] THEN
+    [Number of Records]
+ELSE
+    0
+END
+
+Overall Word Count
+// Overall word count by word
+ATTR({FIXED [Word]: SUM([Number of Records])})
+
+
+p.Bin Size
+
+Word Number (bin)
+

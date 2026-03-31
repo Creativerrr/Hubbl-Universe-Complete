@@ -1,0 +1,104 @@
+hubbl universe unveiled: The plot: Pioneering the Future
+
+This dashboard invites you to explore the rich narratives behind user interactions and forward-looking innovations, even if the visuals might be new terrain. Each graph and chart is a window into the evolving preferences and dynamics of the Hubbl family, guiding us through the landscapes of digital engagement and future possibilities.
+
+gender 
+family status
+income 
+occupation 
+State
+
+Devices users are trading for hubbl
+
+Screen size which hubbl connected
+
+
+Universe Unveiled: Season 1: Through the Digital Lens
+
+Through the Digital Lens: An Analytical Voyage into Our Collective Screen Time
+
+
+Designed with Advertisers in Mind: Discovering the Ultimate Ad Placements
+
+
+Dive into the heart of our streaming culture, where data reveals the unfolding story of how our hubblers consume digital content. 
+These visual narratives takes you on a journey through shifting patterns and emerging trends in our screen time, offering a lens into the collective rhythm of our digital lives.
+
+Deciding Prime Time: Dayparting Puzzle 
+
+Dayparting Breakdown: 24 hours are categorized into periods like 'Breakfast', 'Daytime', and 'Prime Time', with distinct patterns for weekdays and weekends. Pay attention to unique segments like 'Weekend PM' and 'Last Night' for precise content scheduling.  
+
+Unlock the Secrets of TV Audience Patterns🠖
+
+Navigating the Depths of TV Channel Usage: Discover Hidden Viewing Treasures
+
+Empower Your Analysis: Dive into Streaming App Usage and Unearth Hidden Gems
+When to Advertise? Identifying the Optimal Hours from Monday to Friday
+Weekend Watch: When Are Your Ads Most Effective on Saturdays and Sundays?
+
+
+
+
+-----------------
+Universe Unveiled: Season 2: Voice Patterns 
+Voice Patterns: Mapping the Hubble Voice Remote's "Most Loved Buttons"
+Dive into the captivating universe of Hubbl's voice data, where we don't merely listen to what users say, but we follow their commands to their final destinations. This odyssey takes us beyond the voice, into the realm of touch and interaction with the Hubbl Voice Remote and our User Interface (UI). It's here, in the mapping of each command as press , that we uncover the true essence of user engagement, needs, desire, and usage patterns.
+
+
+Introducing our "Most Loved Buttons" visualization within a self-exploratory dashboard, designed to illuminate the intricate narrative of user interaction with the Hubbl Puck. This isn't just about identifying button preferences; it's an immersive dive into the user's daily rhythm, offering you the reins to navigate through the data. From the routine flick of the power button to the purposeful quest for new content or the comforting routine through the TV guide, every choice enriches the broader narrative of user habits and preferences.
+Our deep dive transcends conventional voice command analytics, uncovering the nuanced dimensions of user behavior across a 24-hour timeline. From uncovering new content to adjusting the evening's ambiance with volume controls, and maneuvering through the UI, our analysis captures the essence of daily user engagement. By aligning these insights with Hubbl's offerings, we highlight not just the popular but also the absent, the desired, and the possible enhancements to the Hubbl experience.
+
+
+Join us on this self-guided exploration, where every interaction, whether a button press or a spoken word, contributes to the evolving narrative of user needs. This dashboard is more than a tool for product refinement; it's a canvas for crafting an experience that resonates deeply with users' lifestyles, making every Hubbl interaction not just intuitive but a seamless part of their everyday life.
+
+Voice Insight Treasure Hunt: Uncover Hidden Gems with Deep Analysis
+
+
+----------------
+
+Universe Unveiled Season 3: The Houses of Hubblos
+Welcome to Hubblos, a mystical streaming universe inspired by the epic tales of Game of Thrones and House of Dragons.
+In this vast realm, 16 noble houses represent the various streaming apps that rule the entertainment world. Each house boasts unique strengths and appeals to the citizens of Hubblos, who are the dedicated customers. In Hubblos, 100k citizens navigate their allegiances, each connected to an average of 16 houses. These allegiances are not just superficial; they reflect deep engagement and commitment. The average streaming hours per citizen serve as a testament to their devotion to their chosen houses, showcasing the rich tapestry of preferences that define this unique universe. 
+
+Hubbl: Characters and Houses Explanation
+
+• Citizens (Customers): The lifeblood of Hubblos, representing total users. Each citizen has unique viewing habits and allegiances, reflecting their diverse tastes and preferences. Citizen audiences range from the casual binger to the devoted cinephile, from sports enthusiasts to those who traverse varied genres. 
+
+• Houses (Streaming Apps): The 16 noble houses are the pillars of Hubblos, each offering distinct content that captivates the citizens. Whether it's thrilling dramas, live sports, blockbuster movies, or enchanting children's content, each house has its own unique allure that draws in loyal viewers and shapes the cultural landscape of Hubblos.
+
+
+
+• Alliances: Much like the shifting loyalties in Westeros, the citizens of Hubblos form intricate networks of allegiance. Alliances are created through individual customer co-usage, reflecting the total streaming hours across multiple apps. The average citizen spends 67 hours streaming and uses 3-8 different apps. While some prefer to remain loyal to a single app, others spread their time across up to 16 apps. These diverse viewing patterns create a complex network of co-usage, defining the intricate social structure of Hubblos.
+
+Unveil the Mystical Map of Hubblos
+Explanation of the Visualization
+
+The map of Hubblos, akin to a network map, reveals the living locations and connections of citizens based on their streaming habits. 
+Each house is represented by a node, and citizens are shown as points connected to these nodes by lines: 
+Strong Connections: Amount lines indicate a higher number of shared citizens between houses, showing stronger connections. 
+
+
+Central and Peripheral Positions: Citizens positioned centrally use more apps and thus have more connections, while those on the periphery use fewer apps and have fewer connections.  
+
+
+The Magic of the Sight
+
+"I have been watching you. All of you. All of your lives, with a thousand eyes and one."
+―Three-Eyed Raven
+
+
+Welcome, Seer. As the Three-Eyed Raven, Bran Stark, you now possess the ability to perceive the past and present of the citizens of Hubblos. Through the magic of the Sight, delve into the intricacies of customer behavior and uncover the hidden patterns that shape their engagement.
+
+
+As the Three-Eyed Raven, you can filter by Citizen ID to explore and reveal the true nature of citizen behavior. From login frequencies to streaming durations and preferred asset titles, let's delve into these patterns with the power of the Sight.
+
+The Sight - Customer Usage Analytical Dashboard 
+Harnessing the mystical powers of the Three-Eyed Raven, you can now explore the lives of Hubblos' citizens of Binge, Kayo, Flash, Lifestyle with unparalleled clarity. This analytical dashboard provides insights that are both profound and actionable. 
+
+
+ 
+
+
+
+
+

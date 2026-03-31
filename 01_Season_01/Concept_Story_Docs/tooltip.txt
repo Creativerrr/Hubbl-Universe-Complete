@@ -1,0 +1,31 @@
+IF NOT ISNULL([Measure 0 Keypad]) THEN "Point 0: " + STR([Measure 0 Keypad])
+ELSEIF NOT ISNULL([Measure 1 Keypad]) THEN "Point 1: " + STR([Measure 1 Keypad])
+ELSEIF NOT ISNULL([Measure 2 Keypad]) THEN "Point 2: " + STR([Measure 2 Keypad])
+ELSEIF NOT ISNULL([Measure 3 Keypad ]) THEN "Point 2: " + STR([Measure 3 Keypad ])
+ELSEIF NOT ISNULL([Measure 4 Keypad ]) THEN "Point 2: " + STR([Measure 4 Keypad ])
+ELSEIF NOT ISNULL([Measure 5 Keypad]) THEN "Point 2: " + STR([Measure 5 Keypad])
+ELSEIF NOT ISNULL([Measure 6 Keypad]) THEN "Point 2: " + STR([Measure 6 Keypad])
+ELSEIF NOT ISNULL([Measure 7 Keypad]) THEN "Point 2: " + STR([Measure 7 Keypad])
+ELSEIF NOT ISNULL([Measure 8 Keypad]) THEN "Point 2: " + STR([Measure 8 Keypad])
+ELSEIF NOT ISNULL([Measure 9 Keypad]) THEN "Point 2: " + STR([Measure 9 Keypad])
+ELSEIF NOT ISNULL([Measure Watchlist Button]) THEN "Point 2: " + STR([Measure Watchlist Button])
+ELSEIF NOT ISNULL([Measure Volume Down Button]) THEN "Point 2: " + STR([Measure Volume Down Button])
+ELSEIF NOT ISNULL([Measure Volume Up Button]) THEN "Point 2: " + STR([Measure Volume Up Button])
+ELSEIF NOT ISNULL([Measure Home Button]) THEN "Point 2: " + STR([Measure Home Button])
+ELSEIF NOT ISNULL([Measure Back Button ]) THEN "Point 2: " + STR([Measure Back Button ])
+ELSEIF NOT ISNULL([Measure Down Button]) THEN "Point 2: " + STR([Measure Down Button])
+ELSEIF NOT ISNULL([Measure Up Button]) THEN "Point 2: " + STR([Measure Up Button])
+ELSEIF NOT ISNULL([Measure Forward Button]) THEN "Point 2: " + STR([Measure Forward Button])
+ELSEIF NOT ISNULL([Measure Rewind Button]) THEN "Point 2: " + STR([Measure Rewind Button])
+ELSEIF NOT ISNULL([Measure Select Button]) THEN "Point 2: " + STR([Measure Select Button])
+ELSEIF NOT ISNULL([Measure Quick Settings Button]) THEN "Point 2: " + STR([Measure Quick Settings Button])
+ELSEIF NOT ISNULL([Measure Play & Pause Button]) THEN "Point 2: " + STR([Measure 5 Keypad])
+ELSEIF NOT ISNULL([Measure Kayo Button]) THEN "Point 2: " + STR([Measure 5 Keypad])
+ELSEIF NOT ISNULL([Measure Binge Button]) THEN "Point 2: " + STR([Measure 5 Keypad])
+ELSEIF NOT ISNULL([Measure Netflix Button]) THEN "Point 2: " + STR([Measure 5 Keypad])
+ELSEIF NOT ISNULL([Measure Power Button]) THEN "Point 2: " + STR([Measure 5 Keypad])
+ELSE "No Data"
+END
+
+
+

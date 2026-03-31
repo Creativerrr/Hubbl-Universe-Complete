@@ -1,0 +1,4 @@
+
+Data Sources for S3:
+App Usage Details (Last 8 Months): Extract
+Tableau Asset Stream Summary (30 Weeks): Extract

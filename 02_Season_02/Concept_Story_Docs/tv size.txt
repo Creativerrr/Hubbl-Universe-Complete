@@ -1,0 +1,107 @@
+CASE
+    WHEN 
+        (CONTAINS([consumption-activity_by_play_duration-favourite_device_model], "22") OR
+        CONTAINS([consumption-activity_by_play_duration-favourite_device_model], "23") OR
+        CONTAINS([consumption-activity_by_play_duration-favourite_device_model], "24") OR
+        CONTAINS([consumption-activity_by_play_duration-favourite_device_model], "25") OR
+        CONTAINS([consumption-activity_by_play_duration-favourite_device_model], "26") OR
+        CONTAINS([consumption-activity_by_play_duration-favourite_device_model], "27") OR
+        CONTAINS([consumption-activity_by_play_duration-favourite_device_model], "28") OR
+        CONTAINS([consumption-activity_by_play_duration-favourite_device_model], "29") OR
+        CONTAINS([consumption-activity_by_play_duration-favourite_device_model], "30") OR
+        CONTAINS([consumption-activity_by_play_duration-favourite_device_model], "31") OR
+        CONTAINS([consumption-activity_by_play_duration-favourite_device_model], "32")) THEN "22 - 32"
+    
+    WHEN 
+        (CONTAINS([consumption-activity_by_play_duration-favourite_device_model], "40") OR
+        CONTAINS([consumption-activity_by_play_duration-favourite_device_model], "41") OR
+        CONTAINS([consumption-activity_by_play_duration-favourite_device_model], "42") OR
+        CONTAINS([consumption-activity_by_play_duration-favourite_device_model], "43") OR
+        CONTAINS([consumption-activity_by_play_duration-favourite_device_model], "44")) THEN "40-44"
+    
+    WHEN 
+        (CONTAINS([consumption-activity_by_play_duration-favourite_device_model], "48") OR
+        CONTAINS([consumption-activity_by_play_duration-favourite_device_model], "49") OR
+        CONTAINS([consumption-activity_by_play_duration-favourite_device_model], "50")) THEN "48-50"
+    
+    WHEN 
+        (CONTAINS([consumption-activity_by_play_duration-favourite_device_model], "55") OR
+        CONTAINS([consumption-activity_by_play_duration-favourite_device_model], "56") OR
+        CONTAINS([consumption-activity_by_play_duration-favourite_device_model], "57") OR
+        CONTAINS([consumption-activity_by_play_duration-favourite_device_model], "58") OR
+        CONTAINS([consumption-activity_by_play_duration-favourite_device_model], "59") OR
+        CONTAINS([consumption-activity_by_play_duration-favourite_device_model], "60")) THEN "55-60"
+    
+    WHEN 
+        (CONTAINS([consumption-activity_by_play_duration-favourite_device_model], "65") OR
+        CONTAINS([consumption-activity_by_play_duration-favourite_device_model], "66") OR
+        CONTAINS([consumption-activity_by_play_duration-favourite_device_model], "67") OR
+        CONTAINS([consumption-activity_by_play_duration-favourite_device_model], "68") OR
+        CONTAINS([consumption-activity_by_play_duration-favourite_device_model], "69") OR
+        CONTAINS([consumption-activity_by_play_duration-favourite_device_model], "70")) THEN "65-70"
+    
+    WHEN 
+        (CONTAINS([consumption-activity_by_play_duration-favourite_device_model], "75") OR
+        CONTAINS([consumption-activity_by_play_duration-favourite_device_model], "76") OR
+        CONTAINS([consumption-activity_by_play_duration-favourite_device_model], "77") OR
+        CONTAINS([consumption-activity_by_play_duration-favourite_device_model], "78") OR
+        CONTAINS([consumption-activity_by_play_duration-favourite_device_model], "79") OR
+        CONTAINS([consumption-activity_by_play_duration-favourite_device_model], "80") OR
+        CONTAINS([consumption-activity_by_play_duration-favourite_device_model], "81") OR
+        CONTAINS([consumption-activity_by_play_duration-favourite_device_model], "82") OR
+        CONTAINS([consumption-activity_by_play_duration-favourite_device_model], "83")) THEN "75 - 83"
+    
+    WHEN 
+        (CONTAINS([consumption-activity_by_play_duration-favourite_device_model], "85") OR
+        CONTAINS([consumption-activity_by_play_duration-favourite_device_model], "86") OR
+        CONTAINS([consumption-activity_by_play_duration-favourite_device_model], "87") OR
+        CONTAINS([consumption-activity_by_play_duration-favourite_device_model], "88") OR
+        CONTAINS([consumption-activity_by_play_duration-favourite_device_model], "89") OR
+        CONTAINS([consumption-activity_by_play_duration-favourite_device_model], "90") OR
+        CONTAINS([consumption-activity_by_play_duration-favourite_device_model], "91") OR
+        CONTAINS([consumption-activity_by_play_duration-favourite_device_model], "92") OR
+        CONTAINS([consumption-activity_by_play_duration-favourite_device_model], "93") OR
+        CONTAINS([consumption-activity_by_play_duration-favourite_device_model], "94") OR
+        CONTAINS([consumption-activity_by_play_duration-favourite_device_model], "95") OR
+        CONTAINS([consumption-activity_by_play_duration-favourite_device_model], "96") OR
+        CONTAINS([consumption-activity_by_play_duration-favourite_device_model], "97") OR
+        CONTAINS([consumption-activity_by_play_duration-favourite_device_model], "98") OR
+        CONTAINS([consumption-activity_by_play_duration-favourite_device_model], "99") OR
+        CONTAINS([consumption-activity_by_play_duration-favourite_device_model], "100")) THEN "85 - 100"
+    
+    WHEN 
+        CONTAINS([consumption-activity_by_play_duration-favourite_device_model], "2k") OR
+        CONTAINS([consumption-activity_by_play_duration-favourite_device_model], "4k") OR
+        CONTAINS([consumption-activity_by_play_duration-favourite_device_model], "8k") OR
+        CONTAINS([consumption-activity_by_play_duration-favourite_device_model], "ai") OR
+        CONTAINS([consumption-activity_by_play_duration-favourite_device_model], "android") OR
+        CONTAINS([consumption-activity_by_play_duration-favourite_device_model], "smart") OR
+        CONTAINS([consumption-activity_by_play_duration-favourite_device_model], "aquos") OR
+        CONTAINS([consumption-activity_by_play_duration-favourite_device_model], "atv") OR
+        CONTAINS([consumption-activity_by_play_duration-favourite_device_model], "bauhn") OR
+        CONTAINS([consumption-activity_by_play_duration-favourite_device_model], "beyondtv") OR
+        CONTAINS([consumption-activity_by_play_duration-favourite_device_model], "blade") OR
+        CONTAINS([consumption-activity_by_play_duration-favourite_device_model], "bp") OR
+        CONTAINS([consumption-activity_by_play_duration-favourite_device_model], "eko") OR
+        CONTAINS([consumption-activity_by_play_duration-favourite_device_model], "englaon") OR
+        CONTAINS([consumption-activity_by_play_duration-favourite_device_model], "hat") OR
+        CONTAINS([consumption-activity_by_play_duration-favourite_device_model], "hismart") OR
+        CONTAINS([consumption-activity_by_play_duration-favourite_device_model], "hitachi") OR
+        CONTAINS([consumption-activity_by_play_duration-favourite_device_model], "jvc") OR
+        CONTAINS([consumption-activity_by_play_duration-favourite_device_model], "kogan") OR
+        CONTAINS([consumption-activity_by_play_duration-favourite_device_model], "linsar") OR
+        CONTAINS([consumption-activity_by_play_duration-favourite_device_model], "nesthub") OR
+        CONTAINS([consumption-activity_by_play_duration-favourite_device_model], "netcast") OR
+        CONTAINS([consumption-activity_by_play_duration-favourite_device_model], "percee") OR
+        CONTAINS([consumption-activity_by_play_duration-favourite_device_model], "polaroid") OR
+        CONTAINS([consumption-activity_by_play_duration-favourite_device_model], "realtek") OR
+        CONTAINS([consumption-activity_by_play_duration-favourite_device_model], "svision") OR
+        CONTAINS([consumption-activity_by_play_duration-favourite_device_model], "swtv") OR
+        CONTAINS([consumption-activity_by_play_duration-favourite_device_model], "toshiba") OR
+        CONTAINS([consumption-activity_by_play_duration-favourite_device_model], "tpm") OR
+        CONTAINS([consumption-activity_by_play_duration-favourite_device_model], "uniontv") THEN "MULTI SIZE TV"
+    
+    ELSE "NO TV"
+END
+
+

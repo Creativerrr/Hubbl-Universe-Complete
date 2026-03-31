@@ -1,0 +1,4 @@
+To create a continuous index across two Tableau worksheets, using the existing "Stream Asset Class Parameter" to influence the start of the second worksheet's index based on the ending index of the first worksheet, you need to ensure your calculations are properly set up and linked. Here’s a more detailed step-by-step approach to setting this up:
+
+
+"Stream Asset Class Parameter" string parameter with 
